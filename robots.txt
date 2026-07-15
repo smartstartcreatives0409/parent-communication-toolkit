@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartstartcreatives.github.io/parent-communication-toolkit/sitemap.xml

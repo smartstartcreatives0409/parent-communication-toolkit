@@ -1,0 +1,12 @@
+SmartStartCreatives Website Kit
+├── index.html
+├── README.md
+├── favicon.ico
+├── robots.txt
+├── sitemap.xml
+├── images/
+│   └── README.md
+└── documentation/
+    ├── BEGINNER-SETUP.md
+    ├── UPDATING-THE-SITE.md
+    └── FOLDER-STRUCTURE.txt
